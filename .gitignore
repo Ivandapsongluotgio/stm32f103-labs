@@ -1,0 +1,50 @@
+# Keil uVision / MDK-ARM build artifacts
+Objects/
+Listings/
+RTE/
+DebugConfig/
+*.axf
+*.bin
+*.build_log.htm
+*.crf
+*.d
+*.dep
+*.elf
+*.hex
+*.htm
+*.iex
+*.lnp
+*.map
+*.o
+*.obj
+*.sct
+*.lst
+*.tra
+*.__i
+
+# Keil uVision user-specific and backup files
+*.bak
+*.uvguix.*
+*.uvoptx
+*.uvopt
+*.scvd
+EventRecorderStub.scvd
+JLinkSettings.ini
+JLinkLog.txt
+
+# STM32CubeMX backup files
+*.ioc.bak
+mx.scratch
+
+# OS and editor metadata
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.obsidian/
+
+# Large raw video files (link external video or attach via GitHub web editor)
+*.mp4
+*.mov
+*.avi
+*.mkv
